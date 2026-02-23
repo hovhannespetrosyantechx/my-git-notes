@@ -1,0 +1,1 @@
+GitHub is a popular *website* (a platform) that hosts Git projects online. Think of it like Google Drive or Dropbox for your code. It adds collaboration features like sharing your code with others, reviewing changes, and managing projects. You can use Git without GitHub, but GitHub makes teamwork much easier!
