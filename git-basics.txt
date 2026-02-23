@@ -1,0 +1,5 @@
+git is used for 
+- Tracking all changes over time.
+- Collaborating with others without overwriting work.
+- Reverting to older versions if something breaks.
+- Experimenting with new ideas safely.
